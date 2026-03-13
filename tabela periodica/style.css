@@ -1,0 +1,20 @@
+table { width: 100%;
+height: 100vh;}
+.gasnobre{ background-color: blueviolet; }
+.border { background-color: aqua;}
+.laranja{ background-color: chocolate;}
+.amarelo{background-color: yellow;}
+.aquamarine{background-color: aquamarine;}
+.azul{background-color: rgb(94, 94, 212);}
+.verde{background-color: yellowgreen;}
+.vermelho{background-color: crimson;}
+.rosa{background-color: deeppink;}
+.teal{background-color: teal;}
+
+
+td{
+    width: 50px;
+    height: 8vh;
+    border: solid;
+}
+h2{text-align: center;}
